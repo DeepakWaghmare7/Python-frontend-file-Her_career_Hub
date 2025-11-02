@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Her Carrier Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-bg">
+  <div class="auth-container glass">
+    <a href="index.html" class="back-btn">← Back to Home</a>
+
+    <h2>Welcome Back 💼</h2>
+    <p>Login to continue your journey</p>
+
+    <form onsubmit="showLoginMessage(event)">
+      <label>Email</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required>
+
+      <a href="forgot.html" class="forgot-link">Forgot Password?</a>
+
+      <button class="btn-primary full">Login</button>
+    </form>
+
+    <p class="switch-page">Don’t have an account? <a href="register.html">Sign up</a></p>
+  </div>
+</body>
+</html>

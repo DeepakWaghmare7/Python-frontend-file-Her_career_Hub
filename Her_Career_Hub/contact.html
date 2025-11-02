@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact Us | Her Carrier Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar glass">
+    <div class="container">
+      <h1 class="logo">Her Carrier Hub</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="login.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-section">
+    <div class="container">
+      <h2>Contact Us 📩</h2>
+      <p>We’d love to hear from you! Send us your questions, feedback, or ideas.</p>
+
+      <form id="contactForm" onsubmit="showContactMessage(event)">
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Message</label>
+        <textarea name="message" placeholder="Write your message..." required></textarea>
+
+        <button class="btn-primary full" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Her Carrier Hub | Designed with ❤️ by You</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
